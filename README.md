@@ -1,5 +1,9 @@
 # <img src="assets/evovla_logo.png" width="5%" style="vertical-align: middle;"> EvoVLA: Self-Evolving Vision-Language-Action Model
 
+> [!NOTE]
+> 🚀 **EvoVLA is going multi-agent!** The original EvoVLA asked how a vision-language-action model could improve through its own experience. With **EvoVLA-2**, we take that question one step further: what does self-improvement look like when multiple agents work together? [**Explore EvoVLA-2 →**](https://aigeeksgroup.github.io/EvoVLA-2/)
+
+
 [![arXiv](https://img.shields.io/badge/arXiv-2511.16166-b31b1b.svg)](https://arxiv.org/abs/2511.16166)
 [![Project Page](https://img.shields.io/badge/Project-Page-green)](https://aigeeksgroup.github.io/EvoVLA/)
 [![Model](https://img.shields.io/badge/HuggingFace-Model-yellow)](https://huggingface.co/AIGeeksGroup/EvoVLA)
@@ -18,6 +22,7 @@ This is the official repository for the paper:
 > ### [Paper](https://arxiv.org/abs/2511.16166) | [Website](https://aigeeksgroup.github.io/EvoVLA/) | [Data](https://huggingface.co/datasets/AIGeeksGroup/Discoverse-L) | [Models](https://huggingface.co/AIGeeksGroup/EvoVLA) | [HF Paper](https://huggingface.co/papers/2511.16166)
 
 https://github.com/user-attachments/assets/20ea6d5a-5fcb-4b72-a008-1e94224bf5ed
+
 
 ---
 
